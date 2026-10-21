@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="840" viewBox="0 0 860 840" fill="none">
+  <defs>
+    <linearGradient id="cyanLine" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7EE7FF"/>
+      <stop offset="1" stop-color="#3A7BD5"/>
+    </linearGradient>
+    <radialGradient id="bgGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(430 420) rotate(90) scale(330)">
+      <stop stop-color="#0C2238" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#02050B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#00D2FF" flood-opacity=".25"/>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#000000" flood-opacity=".45"/>
+    </filter>
+  </defs>
+
+  <rect width="860" height="840" fill="url(#bgGlow)"/>
+
+  <g opacity=".4" stroke="url(#cyanLine)" stroke-width="1">
+    <path d="M90 120h180M90 150h110M580 128h190M600 168h150M120 700h180M540 690h230"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <ellipse cx="420" cy="690" rx="260" ry="36" fill="#08121F"/>
+    <rect x="225" y="560" width="390" height="24" rx="10" fill="#0D1A2D"/>
+    <rect x="250" y="586" width="40" height="86" rx="10" fill="#12243B"/>
+    <rect x="550" y="586" width="40" height="86" rx="10" fill="#12243B"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="320" y="372" width="210" height="178" rx="30" fill="#0F1E31"/>
+    <rect x="298" y="312" width="120" height="80" rx="36" fill="#142C45"/>
+    <circle cx="340" cy="350" r="9" fill="#7EE7FF"/>
+    <circle cx="376" cy="350" r="9" fill="#7EE7FF"/>
+    <rect x="328" y="494" width="40" height="84" rx="16" fill="#122942"/>
+    <rect x="482" y="494" width="40" height="84" rx="16" fill="#122942"/>
+    <rect x="284" y="408" width="46" height="120" rx="18" fill="#132B44"/>
+    <rect x="520" y="408" width="46" height="120" rx="18" fill="#132B44"/>
+    <rect x="346" y="384" width="160" height="94" rx="18" fill="#091729"/>
+    <rect x="356" y="396" width="140" height="68" rx="12" fill="#0C1F34" stroke="#1F4E74"/>
+    <path d="M372 444h108M372 430h78M372 416h54" stroke="#7EE7FF" stroke-opacity=".72" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#soft)">
+    <rect x="76" y="200" width="190" height="116" rx="16" fill="#071321" stroke="#2B5F8A"/>
+    <text x="96" y="230" fill="#9FEFFF" font-family="Arial, sans-serif" font-size="14" font-weight="700">IMÁGENES</text>
+    <rect x="96" y="246" width="150" height="8" rx="4" fill="#7EE7FF" fill-opacity=".45"/>
+    <rect x="96" y="264" width="94" height="8" rx="4" fill="#7EE7FF" fill-opacity=".22"/>
+    <circle cx="223" cy="276" r="18" stroke="#7EE7FF" stroke-width="2"/>
+    <path d="M212 281l8-10 6 7 8-9" stroke="#7EE7FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g filter="url(#soft)">
+    <rect x="600" y="210" width="188" height="120" rx="16" fill="#071321" stroke="#2B5F8A"/>
+    <text x="620" y="242" fill="#9FEFFF" font-family="Arial, sans-serif" font-size="14" font-weight="700">OPTIMIZACIÓN IA</text>
+    <path d="M624 286h50M624 270h74M624 254h38" stroke="#7EE7FF" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="742" cy="274" r="20" stroke="#7EE7FF" stroke-width="2"/>
+    <circle cx="742" cy="274" r="8" fill="#7EE7FF" fill-opacity=".7"/>
+  </g>
+
+  <g filter="url(#soft)">
+    <rect x="88" y="390" width="180" height="112" rx="16" fill="#071321" stroke="#2B5F8A"/>
+    <text x="108" y="420" fill="#9FEFFF" font-family="Arial, sans-serif" font-size="14" font-weight="700">MÚSICA</text>
+    <path d="M124 466v-36l48-10v32" stroke="#7EE7FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="124" cy="470" r="10" stroke="#7EE7FF" stroke-width="2"/>
+    <circle cx="172" cy="458" r="10" stroke="#7EE7FF" stroke-width="2"/>
+  </g>
+
+  <g filter="url(#soft)">
+    <rect x="606" y="382" width="184" height="116" rx="16" fill="#071321" stroke="#2B5F8A"/>
+    <text x="626" y="414" fill="#9FEFFF" font-family="Arial, sans-serif" font-size="14" font-weight="700">MARKETING</text>
+    <path d="M630 462v-40l56-18v40l-56 18Z" stroke="#7EE7FF" stroke-width="2"/>
+    <path d="M687 420c10 2 18 10 18 19s-8 17-18 19" stroke="#7EE7FF" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <g opacity=".55" stroke="url(#cyanLine)" stroke-width="2" stroke-linecap="round">
+    <path d="M266 252 320 336M584 266 530 338M266 444 328 442M592 448 530 446"/>
+  </g>
+</svg>

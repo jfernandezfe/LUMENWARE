@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 980" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">IA creativa de Lumenware</title>
+  <desc id="desc">Robot humanoide de inteligencia artificial gestionando procesos creativos mediante interfaces holográficas.</desc>
+
+  <defs>
+    <linearGradient id="metal-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e2c3f"/>
+      <stop offset="0.45" stop-color="#0d1826"/>
+      <stop offset="1" stop-color="#26384f"/>
+    </linearGradient>
+    <linearGradient id="metal-mid" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0" stop-color="#4f677f"/>
+      <stop offset="0.4" stop-color="#2f4359"/>
+      <stop offset="1" stop-color="#1b2a3d"/>
+    </linearGradient>
+    <linearGradient id="cyan-edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7ee7ff" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#7ee7ff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#00d2ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambient-cyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(540 600) rotate(90) scale(260 380)">
+      <stop offset="0" stop-color="#00d2ff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#00d2ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="head-shine" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(560 355) rotate(100) scale(132 102)">
+      <stop offset="0" stop-color="#d8f4ff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#d8f4ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a2133" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#081626" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <filter id="soft-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="panel-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#00d2ff" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <g id="ambient-light">
+    <ellipse cx="540" cy="620" rx="310" ry="210" fill="url(#ambient-cyan)"/>
+    <ellipse cx="410" cy="780" rx="260" ry="90" fill="#00d2ff" opacity="0.08"/>
+  </g>
+
+  <g id="holographic-panels" class="hologram-panel" stroke="#7ee7ff" stroke-opacity="0.85" filter="url(#panel-glow)">
+    <g transform="translate(84 188)">
+      <rect width="220" height="112" rx="12" fill="url(#panel-fill)"/>
+      <text x="14" y="24" fill="#bdf2ff" font-size="14" font-family="Arial, sans-serif">IMÁGENES</text>
+      <rect x="14" y="35" width="64" height="42" rx="6" stroke-width="1.2"/>
+      <path d="M20 71 34 56l10 9 11-13 17 19" stroke-width="1.5"/>
+      <path d="M90 42h114M90 57h86M90 71h102" stroke-width="1.2"/>
+      <rect x="90" y="85" width="72" height="6" rx="3" stroke-width="1.1"/>
+    </g>
+
+    <g transform="translate(300 92)">
+      <rect width="250" height="118" rx="12" fill="url(#panel-fill)"/>
+      <text x="14" y="24" fill="#bdf2ff" font-size="14" font-family="Arial, sans-serif">OPTIMIZACIÓN CON IA</text>
+      <circle cx="38" cy="62" r="6" stroke-width="1.4"/>
+      <circle cx="96" cy="46" r="6" stroke-width="1.4"/>
+      <circle cx="158" cy="68" r="6" stroke-width="1.4"/>
+      <circle cx="218" cy="48" r="6" stroke-width="1.4"/>
+      <path d="M44 60 90 48 152 66 212 50" stroke-width="1.4"/>
+      <path d="M180 90l10 10 24-24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <g transform="translate(840 130)">
+      <rect width="260" height="120" rx="12" fill="url(#panel-fill)"/>
+      <text x="14" y="24" fill="#bdf2ff" font-size="14" font-family="Arial, sans-serif">MÚSICA</text>
+      <path d="M16 86h228" stroke-width="1.2" opacity="0.4"/>
+      <path d="M24 66c8-22 16 22 24 0s16 22 24 0 16 22 24 0 16 22 24 0 16 22 24 0 16 22 24 0" stroke-width="1.6"/>
+      <circle cx="34" cy="96" r="4" stroke-width="1.3"/>
+      <circle cx="58" cy="96" r="4" stroke-width="1.3"/>
+      <rect x="84" y="91" width="68" height="10" rx="5" stroke-width="1.2"/>
+    </g>
+
+    <g transform="translate(878 320)">
+      <rect width="254" height="118" rx="12" fill="url(#panel-fill)"/>
+      <text x="14" y="24" fill="#bdf2ff" font-size="14" font-family="Arial, sans-serif">CONTENIDO EDITABLE</text>
+      <rect x="14" y="34" width="226" height="70" rx="8" stroke-width="1.2"/>
+      <path d="M26 50h96M26 64h152M26 78h118" stroke-width="1.2"/>
+      <rect x="152" y="46" width="76" height="48" rx="6" stroke-width="1.1"/>
+    </g>
+
+    <g transform="translate(100 422)">
+      <rect width="246" height="118" rx="12" fill="url(#panel-fill)"/>
+      <text x="14" y="24" fill="#bdf2ff" font-size="14" font-family="Arial, sans-serif">MARKETING</text>
+      <path d="M24 94V54M54 94V44M84 94V62M114 94V38" stroke-width="2"/>
+      <path d="M150 88l64-20" stroke-width="1.6"/>
+      <path d="M194 56h34l-8 18" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="184" cy="62" r="4" stroke-width="1.2"/>
+    </g>
+
+    <g transform="translate(782 548)">
+      <rect width="278" height="120" rx="12" fill="url(#panel-fill)"/>
+      <text x="14" y="24" fill="#bdf2ff" font-size="14" font-family="Arial, sans-serif">REDES SOCIALES</text>
+      <circle cx="48" cy="68" r="8" stroke-width="1.4"/>
+      <circle cx="126" cy="48" r="7" stroke-width="1.4"/>
+      <circle cx="198" cy="74" r="8" stroke-width="1.4"/>
+      <circle cx="238" cy="46" r="7" stroke-width="1.4"/>
+      <path d="M56 65 118 51 190 71 230 49" stroke-width="1.5"/>
+      <path d="M22 98h74M106 98h54M168 98h90" stroke-width="1.2"/>
+    </g>
+  </g>
+
+  <g id="connections" class="hologram-line" stroke="url(#cyan-edge)" stroke-width="2" stroke-linecap="round" opacity="0.82">
+    <path d="M498 398C370 330 240 286 195 244"/>
+    <path d="M572 370C530 254 468 198 424 154"/>
+    <path d="M628 396C722 286 844 210 914 190"/>
+    <path d="M650 458C814 404 920 366 1006 346"/>
+    <path d="M520 542C352 490 266 486 224 472"/>
+    <path d="M640 590C764 614 830 604 920 608"/>
+    <circle cx="498" cy="398" r="3.2" fill="#7ee7ff" filter="url(#soft-glow)"/>
+    <circle cx="640" cy="590" r="3.2" fill="#7ee7ff" filter="url(#soft-glow)"/>
+    <circle cx="195" cy="244" r="3.2" fill="#7ee7ff" filter="url(#soft-glow)"/>
+  </g>
+
+  <g id="desk">
+    <path d="M280 710h600l40 72H236l44-72Z" fill="#0c1726" opacity="0.9"/>
+    <rect x="320" y="670" width="350" height="24" rx="8" fill="#162335"/>
+    <rect x="352" y="612" width="244" height="62" rx="8" fill="url(#metal-dark)" stroke="#4fcfff" stroke-opacity="0.35"/>
+    <path d="M368 626h210M368 640h180M368 654h162" stroke="#7ee7ff" stroke-opacity="0.4" stroke-width="1.4"/>
+    <rect x="628" y="626" width="108" height="62" rx="8" fill="#101e2e" stroke="#69e3ff" stroke-opacity="0.45"/>
+    <circle cx="682" cy="658" r="14" stroke="#7ee7ff" stroke-width="1.5"/>
+    <path d="M682 648v20M672 658h20" stroke="#7ee7ff" stroke-width="1.3"/>
+  </g>
+
+  <g id="robot">
+    <g id="torso">
+      <path d="M450 462c20-16 52-26 88-26s69 10 89 26l16 118c-22 26-58 41-104 41s-82-15-104-41l15-118Z" fill="url(#metal-dark)"/>
+      <path d="M500 478h78l14 110h-106l14-110Z" fill="url(#metal-mid)" opacity="0.85"/>
+      <path d="M514 510h50M510 538h58M508 566h62" stroke="#7ee7ff" stroke-opacity="0.35" stroke-width="1.6"/>
+      <ellipse cx="540" cy="612" rx="34" ry="10" fill="#081320"/>
+    </g>
+
+    <g id="neck">
+      <rect x="514" y="418" width="52" height="34" rx="10" fill="#1a2b3e"/>
+      <path d="M520 435h40M520 443h40" stroke="#7ee7ff" stroke-opacity="0.5" stroke-width="1.4"/>
+      <circle cx="540" cy="434" r="4" fill="#7ee7ff" filter="url(#soft-glow)"/>
+    </g>
+
+    <g id="head">
+      <path d="M490 276c0-44 33-78 74-78s74 34 74 78v58c0 44-33 80-74 80s-74-36-74-80v-58Z" fill="url(#metal-dark)"/>
+      <path d="M514 232c12-12 30-20 50-20 26 0 48 13 60 34-18-8-38-11-60-11-18 0-34 2-50 9Z" fill="#4f6880" opacity="0.5"/>
+      <ellipse cx="562" cy="326" rx="46" ry="16" fill="#0e1723"/>
+      <rect class="robot-eye" x="516" y="304" width="94" height="18" rx="9" fill="#9ef4ff" opacity="0.82" filter="url(#soft-glow)"/>
+      <path d="M526 313h74" stroke="#e7fcff" stroke-width="1.5" opacity="0.8"/>
+      <path d="M490 312h-18M638 312h18" stroke="#4fd9ff" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+      <path d="M522 354c12 10 30 16 42 16s30-6 42-16" stroke="#7ee7ff" stroke-opacity="0.5" stroke-width="2"/>
+      <ellipse cx="560" cy="350" rx="22" ry="8" fill="#7ee7ff" opacity="0.15"/>
+      <ellipse cx="560" cy="336" rx="92" ry="120" fill="url(#head-shine)"/>
+    </g>
+
+    <g id="left-arm">
+      <path d="M450 494c-36 20-66 46-98 86l30 22c28-34 52-54 85-72l-17-36Z" fill="url(#metal-mid)"/>
+      <circle cx="446" cy="500" r="20" fill="#1a2b3d"/>
+      <circle cx="446" cy="500" r="7" fill="#7ee7ff" opacity="0.8" filter="url(#soft-glow)"/>
+      <path d="M346 582c-18 10-30 22-42 40l30 16c8-13 15-20 28-28l-16-28Z" fill="url(#metal-dark)"/>
+    </g>
+
+    <g id="right-arm">
+      <path d="M634 498c34 18 64 38 100 72l-25 24c-30-26-57-44-91-62l16-34Z" fill="url(#metal-mid)"/>
+      <circle cx="634" cy="500" r="20" fill="#1a2b3d"/>
+      <circle cx="634" cy="500" r="7" fill="#7ee7ff" opacity="0.8" filter="url(#soft-glow)"/>
+      <path d="M744 578c26 17 44 40 54 64l-34 10c-6-16-18-34-38-48l18-26Z" fill="url(#metal-dark)"/>
+    </g>
+
+    <g id="hands">
+      <path d="M302 636c18-8 38-5 58 4l-8 18c-16-8-28-10-44-4l-6-18Z" fill="#2c4057"/>
+      <path d="M760 646c18 4 28 12 40 24l-14 14c-10-11-18-16-30-19l4-19Z" fill="#2a3e54"/>
+      <circle cx="343" cy="648" r="5" fill="#7ee7ff" opacity="0.75"/>
+      <circle cx="774" cy="662" r="5" fill="#7ee7ff" opacity="0.75"/>
+    </g>
+  </g>
+
+  <g id="particles" class="ai-particle" fill="#7ee7ff">
+    <circle cx="162" cy="328" r="1.6" opacity="0.6"/>
+    <circle cx="206" cy="378" r="1.2" opacity="0.45"/>
+    <circle cx="284" cy="142" r="1.5" opacity="0.52"/>
+    <circle cx="900" cy="88" r="1.4" opacity="0.55"/>
+    <circle cx="1038" cy="290" r="1.6" opacity="0.62"/>
+    <circle cx="956" cy="716" r="1.8" opacity="0.6"/>
+    <circle cx="642" cy="174" r="1.3" opacity="0.5"/>
+    <circle cx="738" cy="468" r="1.2" opacity="0.5"/>
+    <path d="M860 500h10M865 495v10" stroke="#7ee7ff" stroke-width="1" opacity="0.5"/>
+    <path d="M246 552h8M250 548v8" stroke="#7ee7ff" stroke-width="1" opacity="0.45"/>
+  </g>
+</svg>

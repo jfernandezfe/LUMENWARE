@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trabaja con nosotros | Lumenware</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header
+      class="work-hero"
+      style="
+        background-image:
+          linear-gradient(
+            135deg,
+            rgba(15, 23, 32, 0.58),
+            rgba(12, 20, 29, 0.68)
+          ),
+          url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1920&q=85'),
+          radial-gradient(circle at 20% 20%, rgba(58, 123, 213, 0.35), transparent 45%),
+          radial-gradient(circle at 80% 30%, rgba(0, 210, 255, 0.3), transparent 35%),
+          linear-gradient(180deg, #0f1720, #0c141d);
+        background-size: cover, cover, auto, auto, auto;
+        background-position: center, center, center, center, center;
+        background-blend-mode: normal, luminosity, normal, normal, normal;
+      "
+    >
+      <div class="hero-overlay"></div>
+
+      <nav class="navbar container">
+        <a href="index.html#top" class="logo glow-text">Lumenware</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Volver al inicio</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero-content container fade-up">
+        <p class="tagline">Expande tu carrera con nosotros</p>
+        <h1 class="glow-text">Trabaja con nosotros</h1>
+        <p>
+          Si tienes experiencia en alguno de nuestros servicios, envíanos tu postulación para
+          formar parte de nuestra red de talento.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section class="section cta">
+        <div class="container cta-box fade-up">
+          <h2 class="glow-text">Formulario de Postulación</h2>
+          <p>Completa tus datos, selecciona tu área y adjunta tu CV.</p>
+
+          <form id="workForm" class="contact-form">
+            <div class="form-row">
+              <input type="text" id="postNombre" name="postNombre" placeholder="Nombre completo" required />
+              <input type="email" id="postCorreo" name="postCorreo" placeholder="Correo electrónico" required />
+            </div>
+
+            <div class="form-row">
+              <input type="tel" id="postTelefono" name="postTelefono" placeholder="Teléfono de contacto" />
+              <select id="postServicio" name="postServicio" required>
+                <option value="">Selecciona un servicio</option>
+                <option>Landing Pages Corporativas</option>
+                <option>Webs para Servicios</option>
+                <option>Ecommerce</option>
+                <option>Edición de Imágenes</option>
+                <option>Creación de Contenido</option>
+                <option>Contenido y Programación Optimizada con IA</option>
+                <option>Análisis Profundo de Procesos</option>
+                <option>Implementación de ERP</option>
+                <option>Integración Tecnológica</option>
+              </select>
+            </div>
+
+            <textarea
+              id="postMensaje"
+              name="postMensaje"
+              rows="6"
+              placeholder="Cuéntanos tu experiencia y cómo puedes aportar al equipo"
+              required
+            ></textarea>
+
+            <div class="upload-row">
+              <label class="btn-secondary" for="postCv">Adjuntar CV / Portafolio</label>
+              <input
+                type="file"
+                id="postCv"
+                name="postCv"
+                accept=".pdf,.doc,.docx,.zip,.rar,.png,.jpg,.jpeg"
+                hidden
+              />
+              <span id="fileName" class="time">Ningún archivo seleccionado</span>
+            </div>
+
+            <button type="submit" class="btn-primary">Enviar postulación</button>
+            <p id="workStatus" class="time"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Lumen Creativa. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/56933273419?text=Hola%20Lumenware%2C%20quiero%20más%20información."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Abrir WhatsApp"
+      title="Escríbenos por WhatsApp"
+    >
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path fill="currentColor" d="M19.11 17.21c-.26-.13-1.54-.76-1.78-.84-.24-.09-.41-.13-.59.13-.17.26-.67.84-.82 1.01-.15.17-.3.19-.56.06-.26-.13-1.1-.4-2.1-1.27-.77-.69-1.3-1.54-1.45-1.8-.15-.26-.02-.4.11-.53.11-.11.26-.3.39-.45.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.59-1.42-.8-1.94-.21-.5-.43-.43-.59-.43h-.5c-.17 0-.45.06-.69.32-.24.26-.91.89-.91 2.16s.93 2.5 1.06 2.67c.13.17 1.83 2.79 4.43 3.91.62.27 1.11.43 1.49.55.63.2 1.2.17 1.65.1.5-.08 1.54-.63 1.76-1.23.22-.61.22-1.13.15-1.23-.06-.1-.24-.17-.5-.3z"/>
+        <path fill="currentColor" d="M16.02 3.2C8.94 3.2 3.2 8.9 3.2 15.95c0 2.48.72 4.88 2.07 6.94L3 29l6.33-2.25a12.84 12.84 0 0 0 6.69 1.84h.01c7.08 0 12.82-5.7 12.82-12.74C28.85 8.9 23.1 3.2 16.02 3.2zm0 23.1h-.01a10.7 10.7 0 0 1-5.45-1.5l-.39-.23-3.76 1.34 1.23-3.67-.25-.38a10.53 10.53 0 0 1-1.66-5.64c0-5.84 4.78-10.59 10.66-10.59 5.88 0 10.66 4.75 10.66 10.59 0 5.84-4.78 10.58-10.66 10.58z"/>
+      </svg>
+    </a>
+
+    <script src="trabaja.js"></script>
+  </body>
+</html>
